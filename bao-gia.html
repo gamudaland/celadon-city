@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Báo Giá &amp; Hình Ảnh Thực Tế Celadon City (Đã Bàn Giao T12/2026) — Nguyễn Chương 0941 27 7117</title>
+  <meta name="description" content="Trang báo giá trực tuyến kèm hình ảnh thực tế từng phân khu đã bàn giao tại Celadon City Tân Phú: Ruby, Emerald, Diamond Alnata, Brilliant, Centery, The Glen. Lọc theo Mua/Thuê, phóng to ảnh sắc nét và tính vay ngân hàng tự động." />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://gamudaland.github.io/celadon-city/bao-gia.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Báo Giá & Hình Ảnh Thực Tế Celadon City — Chuyên Viên Nguyễn Chương" />
+  <meta property="og:description" content="Xem hình ảnh thực tế, giá bán chuyển nhượng & giá thuê cập nhật T12/2026 của 6 phân khu đã bàn giao tại Celadon City Tân Phú." />
+  <meta property="og:image" content="https://gamudaland.github.io/celadon-city/assets/img/the-glen-master.jpg" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <style>
+    .quote-hero {
+      background: linear-gradient(135deg, #0b241c 0%, #143b2e 60%, #1b4d3e 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 22px;
+      border: 1px solid rgba(200, 164, 100, 0.35);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+    }
+    .quote-hero h1 {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+      margin-bottom: 8px;
+      color: #fff;
+    }
+    .quote-hero p {
+      color: rgba(255,255,255,0.88);
+      font-size: 0.95rem;
+      max-width: 700px;
+    }
+    .advisor-pill {
+      background: rgba(255,255,255,0.09);
+      border: 1px solid rgba(200, 164, 100, 0.45);
+      border-radius: 14px;
+      padding: 14px 18px;
+      min-width: 260px;
+    }
+    .advisor-pill .name { font-weight: 800; color: #ebd6ab; font-size: 0.96rem; }
+    .advisor-pill .sub { font-size: 0.82rem; color: rgba(255,255,255,0.82); margin: 3px 0 10px; }
+    .advisor-pill .pill-btns { display: flex; gap: 8px; flex-wrap: wrap; }
+    .advisor-pill .pill-btns a {
+      padding: 7px 12px; border-radius: 8px; font-size: 0.83rem; font-weight: 700; text-decoration: none;
+    }
+    .btn-call-sm { background: #c8a464; color: #0b241c; }
+    .btn-zalo-sm { background: #0068ff; color: #fff; }
+
+    /* Filter Bar */
+    .filter-panel {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      margin-bottom: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .filter-row:last-child { margin-bottom: 0; }
+    .filter-label {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--emerald);
+      min-width: 82px;
+    }
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .chip {
+      border: 1px solid var(--border);
+      background: #faf9f5;
+      color: var(--text);
+      padding: 6px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+      font-family: inherit;
+    }
+    .chip:hover { border-color: var(--gold); }
+    .chip.active {
+      background: var(--emerald);
+      color: var(--gold-light);
+      border-color: var(--emerald);
+    }
+    .result-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Visual Unit Cards */
+    .units-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+      margin-bottom: 30px;
+    }
+    .unit-card {
+      background: #fff;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.18s, box-shadow 0.18s;
+    }
+    .unit-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .unit-photo-wrap {
+      position: relative;
+      cursor: zoom-in;
+      overflow: hidden;
+      background: #0b241c;
+    }
+    .unit-photo-wrap img {
+      width: 100%;
+      height: 215px;
+      object-fit: cover;
+      transition: transform 0.25s;
+    }
+    .unit-photo-wrap:hover img { transform: scale(1.04); }
+    .photo-tag {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 36, 28, 0.88);
+      color: #ebd6ab;
+      font-size: 0.73rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(200, 164, 100, 0.45);
+    }
+    .photo-count {
+      position: absolute;
+      bottom: 10px;
+      right: 10px;
+      background: rgba(15, 23, 42, 0.78);
+      color: #fff;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .unit-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .unit-zone {
+      font-size: 0.76rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #8c6422;
+      margin-bottom: 4px;
+    }
+    .unit-title {
+      font-size: 1.04rem;
+      font-weight: 800;
+      color: var(--emerald);
+      margin-bottom: 10px;
+      line-height: 1.35;
+    }
+    .price-box {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      background: #faf8f3;
+      border: 1px solid var(--border-soft);
+      border-radius: 10px;
+      padding: 10px;
+      margin-bottom: 12px;
+    }
+    .price-col small {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .price-col strong {
+      font-size: 0.96rem;
+      color: #0b241c;
+    }
+    .price-col.sale strong { color: #b45309; }
+    .unit-specs {
+      list-style: none;
+      font-size: 0.84rem;
+      color: var(--muted);
+      margin-bottom: 14px;
+      flex: 1;
+    }
+    .unit-specs li { margin-bottom: 5px; }
+    .unit-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .u-btn {
+      padding: 9px 10px;
+      border-radius: 9px;
+      font-size: 0.81rem;
+      font-weight: 700;
+      text-align: center;
+      cursor: pointer;
+      border: none;
+      font-family: inherit;
+      text-decoration: none !important;
+    }
+    .u-btn-calc {
+      background: #ecfdf5;
+      color: #143b2e;
+      border: 1px solid #bbf7d0;
+    }
+    .u-btn-zalo {
+      background: #0068ff;
+      color: #fff;
+    }
+
+    /* Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+    .calc-form label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--emerald);
+      margin-bottom: 6px;
+    }
+    .calc-form input, .calc-form select {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.95rem;
+      font-family: inherit;
+      margin-bottom: 14px;
+      background: #fff;
+    }
+    .calc-result {
+      background: linear-gradient(135deg, #0b241c 0%, #143b2e 100%);
+      color: #fff;
+      border-radius: 14px;
+      padding: 20px;
+      border: 1px solid rgba(200, 164, 100, 0.4);
+    }
+    .calc-result h3 {
+      color: #ebd6ab;
+      font-size: 1.08rem;
+      margin-bottom: 14px;
+    }
+    .res-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+      font-size: 0.92rem;
+    }
+    .res-row strong { color: #ebd6ab; font-size: 1rem; }
+    .res-note {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.72);
+      margin-top: 12px;
+    }
+
+    /* Lightbox Modal */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(5, 14, 11, 0.93);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lb-box {
+      max-width: 960px;
+      width: 100%;
+      background: #10261e;
+      border: 1px solid rgba(200, 164, 100, 0.45);
+      border-radius: 16px;
+      overflow: hidden;
+      color: #fff;
+    }
+    .lb-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 12px 16px;
+      border-bottom: 1px solid rgba(255,255,255,0.12);
+    }
+    .lb-title { font-weight: 700; color: #ebd6ab; font-size: 0.95rem; }
+    .lb-close {
+      background: rgba(255,255,255,0.12);
+      color: #fff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+    .lb-stage {
+      position: relative;
+      background: #000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      max-height: 68vh;
+    }
+    .lb-stage img {
+      max-height: 68vh;
+      width: auto;
+      max-width: 100%;
+      object-fit: contain;
+    }
+    .lb-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(11, 36, 28, 0.85);
+      color: #ebd6ab;
+      border: 1px solid rgba(200, 164, 100, 0.5);
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      font-size: 1.25rem;
+      cursor: pointer;
+    }
+    .lb-prev { left: 12px; }
+    .lb-next { right: 12px; }
+    .lb-thumbs {
+      display: flex;
+      gap: 8px;
+      padding: 10px 14px;
+      overflow-x: auto;
+      background: #0b1c16;
+    }
+    .lb-thumbs img {
+      width: 78px;
+      height: 54px;
+      object-fit: cover;
+      border-radius: 6px;
+      cursor: pointer;
+      opacity: 0.6;
+      border: 2px solid transparent;
+    }
+    .lb-thumbs img.active {
+      opacity: 1;
+      border-color: #c8a464;
+    }
+
+    .toast {
+      position: fixed;
+      left: 50%;
+      bottom: 24px;
+      transform: translateX(-50%);
+      background: #0b241c;
+      color: #ebd6ab;
+      border: 1px solid #c8a464;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.86rem;
+      font-weight: 600;
+      z-index: 1000;
+      display: none;
+      box-shadow: 0 10px 24px rgba(0,0,0,0.35);
+    }
+
+    @media (max-width: 960px) {
+      .units-grid { grid-template-columns: repeat(2, 1fr); }
+      .calc-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 680px) {
+      .units-grid { grid-template-columns: 1fr; }
+    }
+    @media print {
+      .site-header, .floating-cta, .filter-panel, .u-btn, .site-footer { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap">
+      <a class="brand" href="index.html"><span class="brand-mark">C</span><span>Celadon City Hub</span></a>
+      <button class="menu-toggle" type="button">Menu ☰</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Tổng quan</a></li>
+        <li><a href="the-glen.html">The Glen</a></li>
+        <li><a href="diamond-alnata.html">Diamond Alnata</a></li>
+        <li><a href="diamond-brilliant.html">Diamond Brilliant</a></li>
+        <li><a href="diamond-centery.html">Diamond Centery</a></li>
+        <li><a href="emerald.html">Emerald</a></li>
+        <li><a href="ruby.html">Ruby</a></li>
+        <li><a href="bao-gia.html" class="nav-cta active">Báo giá thực tế</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="quote-hero">
+      <div>
+        <span class="eyebrow">Cập nhật T12/2026 • 100% Phân khu đã bàn giao</span>
+        <h1>Báo Giá &amp; Hình Ảnh Thực Tế Celadon City</h1>
+        <p>Chọn phân khu và loại căn bên dưới để xem <strong>hình ảnh thực tế sắc nét (bấm vào ảnh để phóng to)</strong>, so sánh giá bán chuyển nhượng &amp; giá thuê mới nhất và tính thử chi phí trả góp ngân hàng.</p>
+      </div>
+      <div class="advisor-pill">
+        <div class="name">Nguyễn Chương — Celadon City</div>
+        <div class="sub">Chuyên giỏ hàng chính chủ • Xem nhà 24/7</div>
+        <div class="pill-btns">
+          <a class="btn-call-sm" href="tel:0941277117">📞 0941 27 7117</a>
+          <a class="btn-zalo-sm" href="https://zalo.me/0941277117" target="_blank" rel="noopener">💬 Nhắn Zalo</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Filter Bar -->
+    <section class="filter-panel" aria-label="Bộ lọc báo giá">
+      <div class="filter-row">
+        <span class="filter-label">Phân khu:</span>
+        <div class="chip-group" id="zoneFilters">
+          <button class="chip active" data-zone="all">Tất cả 6 khu</button>
+          <button class="chip" data-zone="ruby">Ruby (Sổ hồng)</button>
+          <button class="chip" data-zone="emerald">Emerald</button>
+          <button class="chip" data-zone="alnata">Diamond Alnata / Plus</button>
+          <button class="chip" data-zone="brilliant">Diamond Brilliant</button>
+          <button class="chip" data-zone="centery">Diamond Centery</button>
+          <button class="chip" data-zone="glen">The Glen (Villa)</button>
+        </div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">Loại căn:</span>
+        <div class="chip-group" id="typeFilters">
+          <button class="chip active" data-type="all">Tất cả loại căn</button>
+          <button class="chip" data-type="1pn">1PN</button>
+          <button class="chip" data-type="2pn">2PN</button>
+          <button class="chip" data-type="3pn">3PN</button>
+          <button class="chip" data-type="villa">Sky-Linked / Condo Villa</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="result-bar">
+      <span id="resultCount">Đang hiển thị <strong>11</strong> dòng sản phẩm đã bàn giao tại Celadon City</span>
+      <button class="chip" type="button" onclick="window.print()">🖨️ In / Lưu PDF Báo Giá</button>
+    </div>
+
+    <!-- Visual Unit Cards Grid -->
+    <section class="units-grid" id="unitsGrid"></section>
+
+    <!-- Interactive Loan & Cost Calculator -->
+    <section class="section" id="tinh-vay">
+      <h2 class="section-title">Công Cụ Ước Tính Trả Góp Ngân Hàng &amp; Chi Phí Sang Tên</h2>
+      <p class="section-lead">Bấm nút <strong>"Tính vay"</strong> trên bất kỳ căn nào ở trên hoặc nhập trực tiếp giá căn bạn đang quan tâm để xem dòng tiền ngay lập tức.</p>
+      <div class="calc-grid">
+        <div class="calc-form">
+          <label for="calcPrice">Giá trị căn hộ / Villa (Tỷ VNĐ)</label>
+          <input type="number" id="calcPrice" value="4.4" step="0.1" min="1" max="50" />
+
+          <label for="calcLoanPct">Tỷ lệ vay ngân hàng (%)</label>
+          <select id="calcLoanPct">
+            <option value="0">Không vay (Thanh toán 100%)</option>
+            <option value="50">Vay 50% giá trị căn</option>
+            <option value="60">Vay 60% giá trị căn</option>
+            <option value="70" selected>Vay 70% giá trị căn (Phổ biến)</option>
+            <option value="80">Vay 80% (Áp dụng căn đã có sổ hồng)</option>
+          </select>
+
+          <label for="calcYears">Thời hạn vay (Năm)</label>
+          <select id="calcYears">
+            <option value="10">10 năm</option>
+            <option value="15">15 năm</option>
+            <option value="20" selected>20 năm</option>
+            <option value="25">25 năm</option>
+            <option value="30">30 năm</option>
+          </select>
+
+          <label for="calcRate">Lãi suất tham khảo (%/năm)</label>
+          <input type="number" id="calcRate" value="7.5" step="0.1" min="3" max="15" />
+        </div>
+
+        <div class="calc-result">
+          <h3 id="calcHeading">Bảng tính dòng tiền dự kiến</h3>
+          <div class="res-row"><span>Giá trị căn hộ:</span> <strong id="outPrice">4,40 tỷ</strong></div>
+          <div class="res-row"><span>Vốn tự có cần chuẩn bị:</span> <strong id="outEquity">1,32 tỷ</strong></div>
+          <div class="res-row"><span>Số tiền vay ngân hàng:</span> <strong id="outLoan">3,08 tỷ</strong></div>
+          <div class="res-row"><span>Trả góp dự kiến tháng đầu (Gốc + Lãi):</span> <strong id="outMonthly">~32,1 triệu/tháng</strong></div>
+          <div class="res-row"><span>Phí trước bạ &amp; công chứng ước tính (~0,6%):</span> <strong id="outFees">~26,4 triệu</strong></div>
+          <div class="res-note">* Số liệu tính theo phương pháp dư nợ giảm dần mang tính tham khảo. Liên hệ Nguyễn Chương (0941 27 7117) để nhận bảng tính chi tiết từng ngân hàng (Vietcombank, BIDV, ACB, Shinhan, Hong Leong).</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Photo Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to">
+    <div class="lb-box">
+      <div class="lb-top">
+        <span class="lb-title" id="lbTitle">Hình ảnh thực tế</span>
+        <button class="lb-close" id="lbClose" type="button">Đóng ✕</button>
+      </div>
+      <div class="lb-stage">
+        <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Ảnh trước">‹</button>
+        <img id="lbImg" src="" alt="Hình ảnh thực tế căn hộ Celadon City" />
+        <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Ảnh tiếp">›</button>
+      </div>
+      <div class="lb-thumbs" id="lbThumbs"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast">Đã sao chép thông tin căn — đang mở Zalo Nguyễn Chương...</div>
+
+  <footer class="site-footer">
+    <div class="footer-bottom">
+      <span>© 2026 Chuyên viên tư vấn Celadon City - Nguyễn Chương • Hotline/Zalo: 0941 27 7117</span>
+      <a href="index.html">← Quay lại Trang chủ Celadon City</a>
+    </div>
+  </footer>
+
+  <div class="floating-cta">
+    <a href="tel:0941277117">📞 0941 27 7117</a>
+    <a class="zalo-btn" href="https://zalo.me/0941277117" target="_blank" rel="noopener">💬 Chat Zalo</a>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+  <script>
+    const UNITS = [
+      {
+        zone: 'ruby', zoneName: 'Ruby Precinct', type: '2pn',
+        title: 'Căn hộ 2PN Ruby — Đã Có Sổ Hồng Sẵn',
+        tag: 'Sổ hồng sẵn • Sát AEON Mall',
+        sale: '3,8 – 4,2 tỷ', rent: '10 – 12,5 tr/tháng', basePrice: 4.0,
+        specs: ['Diện tích: 65 – 71 m² (2PN – 2WC)', 'Bàn giao: Đã ở ổn định, sang tên công chứng ngay', 'Phí quản lý: ~11.500 đ/m² • Đi bộ 2 phút ra AEON Mall'],
+        photos: ['assets/img/celadon-park.jpg', 'assets/img/celadon-interior.jpg', 'assets/img/celadon-park-2.jpg']
+      },
+      {
+        zone: 'ruby', zoneName: 'Ruby Precinct', type: '3pn',
+        title: 'Căn hộ 3PN Ruby — Sổ Hồng Riêng Rộng Thoáng',
+        tag: 'Sổ hồng sẵn • Vay đến 80%',
+        sale: '4,6 – 5,2 tỷ', rent: '12,5 – 15 tr/tháng', basePrice: 4.9,
+        specs: ['Diện tích: 78 – 98 m² (3PN – 2WC)', 'Phù hợp gia đình cần 3PN ngân sách dưới 5,2 tỷ', 'Hỗ trợ vay ngân hàng nhanh, nhận nhà ở liền'],
+        photos: ['assets/img/celadon-park-3.jpg', 'assets/img/celadon-interior.jpg', 'assets/img/celadon-park.jpg']
+      },
+      {
+        zone: 'emerald', zoneName: 'Emerald Precinct', type: '1pn',
+        title: 'Căn hộ 1PN Emerald — Tối Ưu Ở & Cho Thuê',
+        tag: 'Đã bàn giao • Dễ cho thuê',
+        sale: '~3,8 tỷ', rent: '11 – 12,5 tr/tháng', basePrice: 3.8,
+        specs: ['Diện tích: 53 m² (1PN – 1WC, ban công kính)', 'Thiết kế hiện đại, đối diện công viên 16,4 ha', 'Tỷ lệ lấp đầy cho thuê cao nhất khu Tây TP.HCM'],
+        photos: ['assets/img/celadon-interior-3.jpg', 'assets/img/celadon-green-3.jpg', 'assets/img/celadon-interior.jpg']
+      },
+      {
+        zone: 'emerald', zoneName: 'Emerald Precinct', type: '2pn',
+        title: 'Căn hộ 2PN Emerald — View Công Viên Xanh Mát',
+        tag: 'Đã bàn giao • Bán chạy nhất',
+        sale: '~4,4 tỷ', rent: '12 – 15,5 tr/tháng', basePrice: 4.4,
+        specs: ['Diện tích: 63 – 84 m² (2PN 1WC hoặc 2PN 2WC)', 'Cửa kính lớn đón gió tự nhiên, công viên nội khu rộng', 'Nhiều căn full nội thất đẹp xách vali vào ở ngay'],
+        photos: ['assets/img/celadon-interior-4.jpg', 'assets/img/celadon-green-3.jpg', 'assets/img/celadon-interior-3.jpg']
+      },
+      {
+        zone: 'emerald', zoneName: 'Emerald Precinct', type: '3pn',
+        title: 'Căn hộ 3PN Emerald — Ban Công Rộng 104–112m²',
+        tag: 'Đã bàn giao • Gia đình trẻ',
+        sale: '~6,5 tỷ', rent: '16 – 19 tr/tháng', basePrice: 6.5,
+        specs: ['Diện tích: 104 – 112 m² (3PN – 2WC)', 'Không gian sinh hoạt chung rộng, sát trường học liên cấp', 'Thanh khoản chuyển nhượng và cho thuê rất tốt'],
+        photos: ['assets/img/celadon-interior.jpg', 'assets/img/celadon-park-2.jpg', 'assets/img/celadon-interior-4.jpg']
+      },
+      {
+        zone: 'alnata', zoneName: 'Diamond Alnata / Plus', type: '2pn',
+        title: 'Căn hộ 2PN Diamond Alnata & Alnata Plus',
+        tag: 'Đã bàn giao • Tiện ích tầng 5',
+        sale: '6,9 – 7,5 tỷ', rent: '15 – 19 tr/tháng', basePrice: 7.2,
+        specs: ['Diện tích: 85 – 92 m² (2PN – 2WC)', 'Nội thất cao cấp Grohe/Bosch, đường chạy bộ tầng 5', 'Mặt tiền đại lộ Gamuda 61m sầm uất nhất dự án'],
+        photos: ['assets/img/diamond-alnata-hero.jpg', 'assets/img/celadon-amenities.jpg', 'assets/img/celadon-interior-2.jpg']
+      },
+      {
+        zone: 'alnata', zoneName: 'Diamond Alnata / Plus', type: '3pn',
+        title: 'Căn hộ 3PN Diamond Alnata — View Đại Lộ / Công Viên',
+        tag: 'Đã bàn giao • Cao cấp',
+        sale: '8,6 – 11 tỷ', rent: '20 – 28 tr/tháng', basePrice: 9.5,
+        specs: ['Diện tích: 104 – 118 m² (3PN – 2WC)', 'Sảnh đón sang trọng, hồ bơi vô cực & Clubhouse riêng', 'Tháp A1–A4 (Alnata) & A5–A8 (Alnata Plus)'],
+        photos: ['assets/img/celadon-amenities-2.jpg', 'assets/img/diamond-alnata-hero.jpg', 'assets/img/celadon-interior-2.jpg']
+      },
+      {
+        zone: 'alnata', zoneName: 'Diamond Alnata', type: 'villa',
+        title: 'Sky-Linked Villa (SKV) — Ô Tô Chạy Thẳng Lên Cửa',
+        tag: 'Độc bản TP.HCM • Gara 2 ô tô',
+        sale: '11 – 16 tỷ', rent: '28 – 42 tr/tháng', basePrice: 13.5,
+        specs: ['Diện tích: 160 – 240 m² (Tầng 2–4 có đường dốc ô tô)', 'Đậu 2 xe hơi ngay trước cửa căn hộ cực kỳ riêng tư', 'Hưởng trọn tiện ích tầng 5 & an ninh thẻ từ'],
+        photos: ['assets/img/diamond-alnata-hero.jpg', 'assets/img/celadon-amenities.jpg', 'assets/img/celadon-amenities-2.jpg']
+      },
+      {
+        zone: 'brilliant', zoneName: 'Diamond Brilliant', type: '3pn',
+        title: 'Căn hộ 2PN+1 & 3PN Diamond Brilliant (96–160m²)',
+        tag: 'Đã bàn giao • Công viên riêng 4 ha',
+        sale: '7,5 – 10,5 tỷ', rent: '18 – 32 tr/tháng', basePrice: 8.8,
+        specs: ['Diện tích: 96–112 m² (2PN+1) & 131–160 m² (3PN, căn góc 142m²)', 'Mật độ chỉ 28%, công viên 4 ha không xe cơ giới', 'Phòng tắm bồn nằm 5 sao, Sky Lounge tầng 12–13'],
+        photos: ['assets/img/diamond-brilliant-hero.jpg', 'assets/img/celadon-green.jpg', 'assets/img/celadon-green-2.jpg', 'assets/img/celadon-amenities-3.jpg']
+      },
+      {
+        zone: 'centery', zoneName: 'Diamond Centery', type: '2pn',
+        title: 'Căn hộ 2PN & 3PN Diamond Centery — Resort Biển Nhân Tạo',
+        tag: 'Mới bàn giao • Có ô xe định danh',
+        sale: '2PN: 7,2–8,5 tỷ | 3PN: 9,5–11 tỷ', rent: '17 – 30 tr/tháng', basePrice: 7.8,
+        specs: ['Diện tích: 86–96 m² (2PN) & 108–120 m² (3PN)', 'Phân khu mới nhất cụm Diamond, bãi cát trắng nhân tạo', 'Nhiều căn kèm ô đậu xe hơi định danh cực giá trị'],
+        photos: ['assets/img/diamond-centery.jpg', 'assets/img/diamond-centery-2.jpg', 'assets/img/diamond-centery-3.jpg', 'assets/img/diamond-centery-4.jpg']
+      },
+      {
+        zone: 'glen', zoneName: 'The Glen (Condo Villa)', type: 'villa',
+        title: 'Condo Villa The Glen — 1 Hầm + 4,5 Tầng Thang Máy Riêng',
+        tag: 'Giới hạn 98 căn • Compound 24/7',
+        sale: '24 – 38 tỷ', rent: '55 – 85 tr/tháng', basePrice: 27.0,
+        specs: ['Đất 80–116 m² • Tổng sàn 300–400 m² (1 hầm 2 ô tô)', 'Sở hữu lâu dài, nằm trong lõi an ninh Diamond Brilliant', 'Thích hợp đại gia đình an cư hoặc làm văn phòng cao cấp'],
+        photos: ['assets/img/the-glen-master.jpg', 'assets/img/the-glen.jpg', 'assets/img/the-glen-2.jpg', 'assets/img/the-glen-3.jpg', 'assets/img/the-glen-4.jpg']
+      }
+    ];
+
+    let activeZone = 'all';
+    let activeType = 'all';
+    let lbPhotos = [];
+    let lbIdx = 0;
+
+    function renderUnits() {
+      const grid = document.getElementById('unitsGrid');
+      const filtered = UNITS.filter(u => {
+        const zOk = activeZone === 'all' || u.zone === activeZone;
+        const tOk = activeType === 'all' || u.type === activeType || (activeType === '2pn' && (u.zone === 'brilliant' || u.zone === 'centery')) || (activeType === '3pn' && u.zone === 'centery');
+        return zOk && tOk;
+      });
+
+      document.getElementById('resultCount').innerHTML = `Đang hiển thị <strong>${filtered.length}</strong> dòng sản phẩm đã bàn giao phù hợp`;
+
+      grid.innerHTML = filtered.map((u, idx) => `
+        <article class="unit-card">
+          <div class="unit-photo-wrap" onclick="openLightbox(${UNITS.indexOf(u)})" title="Bấm để xem ảnh thực tế phóng to">
+            <img src="${u.photos[0]}" alt="${u.title}" loading="lazy" />
+            <span class="photo-tag">${u.tag}</span>
+            <span class="photo-count">📷 ${u.photos.length} ảnh thực tế</span>
+          </div>
+          <div class="unit-body">
+            <div class="unit-zone">${u.zoneName}</div>
+            <h2 class="unit-title">${u.title}</h2>
+            <div class="price-box">
+              <div class="price-col sale"><small>Giá mua bán</small><strong>${u.sale}</strong></div>
+              <div class="price-col"><small>Giá cho thuê</small><strong>${u.rent}</strong></div>
+            </div>
+            <ul class="unit-specs">
+              ${u.specs.map(s => `<li>• ${s}</li>`).join('')}
+            </ul>
+            <div class="unit-actions">
+              <button class="u-btn u-btn-calc" type="button" onclick="selectForCalc(${u.basePrice}, '${u.title.replace(/'/g, '')}')">🧮 Tính vay căn này</button>
+              <button class="u-btn u-btn-zalo" type="button" onclick="inquireZalo('${u.title.replace(/'/g, '')}', '${u.sale}', '${u.rent}')">💬 Zalo nhận ảnh thật</button>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    // Filters
+    document.querySelectorAll('#zoneFilters .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#zoneFilters .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeZone = btn.dataset.zone;
+        renderUnits();
+      });
+    });
+    document.querySelectorAll('#typeFilters .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#typeFilters .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeType = btn.dataset.type;
+        renderUnits();
+      });
+    });
+
+    // Calculator
+    function updateCalc() {
+      const priceTy = parseFloat(document.getElementById('calcPrice').value) || 0;
+      const loanPct = parseFloat(document.getElementById('calcLoanPct').value) || 0;
+      const years = parseInt(document.getElementById('calcYears').value, 10) || 20;
+      const rateYear = parseFloat(document.getElementById('calcRate').value) || 7.5;
+
+      const loanTy = priceTy * (loanPct / 100);
+      const equityTy = priceTy - loanTy;
+      const months = years * 12;
+      const monthlyPrincipal = (loanTy * 1000) / months; // triệu
+      const firstMonthInterest = (loanTy * 1000) * (rateYear / 100 / 12);
+      const firstMonthTotal = loanPct === 0 ? 0 : (monthlyPrincipal + firstMonthInterest);
+      const feesTr = priceTy * 1000 * 0.006;
+
+      document.getElementById('outPrice').textContent = priceTy.toFixed(2).replace('.', ',') + ' tỷ';
+      document.getElementById('outEquity').textContent = equityTy.toFixed(2).replace('.', ',') + ' tỷ';
+      document.getElementById('outLoan').textContent = loanTy.toFixed(2).replace('.', ',') + ' tỷ';
+      document.getElementById('outMonthly').textContent = loanPct === 0 ? '0 đ (Không vay)' : ('~' + firstMonthTotal.toFixed(1).replace('.', ',') + ' triệu/tháng');
+      document.getElementById('outFees').textContent = '~' + feesTr.toFixed(1).replace('.', ',') + ' triệu';
+    }
+
+    window.selectForCalc = function (price, title) {
+      document.getElementById('calcPrice').value = price;
+      document.getElementById('calcHeading').textContent = 'Dự toán: ' + title;
+      updateCalc();
+      document.getElementById('tinh-vay').scrollIntoView({ behavior: 'smooth' });
+    };
+
+    window.inquireZalo = function (title, sale, rent) {
+      const msg = `Chào anh Chương, tôi quan tâm "${title}" (Mua: ${sale} | Thuê: ${rent}). Gửi giúp tôi ảnh thực tế các căn đang trống nhé!`;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(msg).catch(() => {});
+      }
+      const t = document.getElementById('toast');
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 3000);
+      window.open('https://zalo.me/0941277117', '_blank', 'noopener');
+    };
+
+    // Lightbox
+    window.openLightbox = function (unitIdx) {
+      const u = UNITS[unitIdx];
+      lbPhotos = u.photos;
+      lbIdx = 0;
+      document.getElementById('lbTitle').textContent = u.title + ' — ' + u.sale;
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+    };
+
+    function renderLightbox() {
+      document.getElementById('lbImg').src = lbPhotos[lbIdx];
+      document.getElementById('lbThumbs').innerHTML = lbPhotos.map((src, i) =>
+        `<img src="${src}" class="${i === lbIdx ? 'active' : ''}" onclick="setLbIdx(${i})" alt="Ảnh ${i+1}" />`
+      ).join('');
+    }
+    window.setLbIdx = function (i) { lbIdx = i; renderLightbox(); };
+    document.getElementById('lbPrev').onclick = () => { lbIdx = (lbIdx - 1 + lbPhotos.length) % lbPhotos.length; renderLightbox(); };
+    document.getElementById('lbNext').onclick = () => { lbIdx = (lbIdx + 1) % lbPhotos.length; renderLightbox(); };
+    document.getElementById('lbClose').onclick = () => document.getElementById('lightbox').classList.remove('open');
+    document.getElementById('lightbox').addEventListener('click', e => {
+      if (e.target.id === 'lightbox') document.getElementById('lightbox').classList.remove('open');
+    });
+
+    ['calcPrice', 'calcLoanPct', 'calcYears', 'calcRate'].forEach(id => {
+      document.getElementById(id).addEventListener('input', updateCalc);
+      document.getElementById(id).addEventListener('change', updateCalc);
+    });
+
+    renderUnits();
+    updateCalc();
+  </script>
+</body>
+</html>
