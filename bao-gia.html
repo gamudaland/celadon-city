@@ -400,6 +400,111 @@
       box-shadow: 0 10px 24px rgba(0,0,0,0.35);
     }
 
+    /* Hot Real Listings Showcase */
+    .hot-section {
+      background: #fff;
+      border: 2px solid rgba(200, 164, 100, 0.55);
+      border-radius: 18px;
+      padding: 24px 22px;
+      margin-bottom: 26px;
+      box-shadow: var(--shadow-md);
+    }
+    .hot-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .hot-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+    .hot-card {
+      background: #fdfcf9;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow-sm);
+    }
+    .hot-cover {
+      position: relative;
+      cursor: zoom-in;
+      background: #0b241c;
+    }
+    .hot-cover img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      transition: transform 0.25s;
+    }
+    .hot-cover:hover img { transform: scale(1.03); }
+    .hot-badge {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      color: #fff;
+      background: #b45309;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    }
+    .hot-badge.rent { background: #0f766e; }
+    .hot-thumbs {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+      padding: 4px;
+      background: #10261e;
+    }
+    .hot-thumbs img {
+      width: 100%;
+      height: 62px;
+      object-fit: cover;
+      border-radius: 4px;
+      cursor: zoom-in;
+      opacity: 0.92;
+      transition: opacity 0.15s;
+    }
+    .hot-thumbs img:hover { opacity: 1; }
+    .hot-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .hot-price {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: #b45309;
+      margin: 6px 0 10px;
+    }
+    .hot-price.rent { color: #0f766e; }
+    .hot-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .hot-pills span {
+      background: #ecfdf5;
+      color: #143b2e;
+      border: 1px solid #bbf7d0;
+      font-size: 0.77rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    @media (max-width: 860px) {
+      .hot-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 960px) {
       .units-grid { grid-template-columns: repeat(2, 1fr); }
       .calc-grid { grid-template-columns: 1fr; }
@@ -447,7 +552,25 @@
       </div>
     </section>
 
+    <!-- HOT REAL LISTINGS SHOWCASE (49 REAL PHOTOS) -->
+    <section class="hot-section" id="gio-hang-thuc-te">
+      <div class="hot-header">
+        <div>
+          <span class="badge badge-gold">🔥 Cập nhật mới nhất • Ảnh chụp thực tế 100%</span>
+          <h2 class="section-title" style="margin-top:6px;">Giỏ Hàng Căn Thật Đang Chào Bán &amp; Cho Thuê</h2>
+          <p class="section-lead" style="margin-bottom:0;">Bấm vào bất kỳ hình ảnh nào để phóng to xem trọn bộ 10–14 ảnh thực tế của từng căn hộ.</p>
+        </div>
+        <div class="chip-group" id="hotFilters">
+          <button class="chip active" data-deal="all">Tất cả (4 căn)</button>
+          <button class="chip" data-deal="sale">Đang Bán (3)</button>
+          <button class="chip" data-deal="rent">Cho Thuê (1)</button>
+        </div>
+      </div>
+      <div class="hot-grid" id="hotGrid"></div>
+    </section>
+
     <!-- Interactive Filter Bar -->
+    <h2 class="section-title" style="margin-bottom:10px;">Khung Giá Tham Khảo Toàn Bộ 6 Phân Khu Celadon City</h2>
     <section class="filter-panel" aria-label="Bộ lọc báo giá">
       <div class="filter-row">
         <span class="filter-label">Phân khu:</span>
@@ -557,6 +680,117 @@
 
   <script src="assets/js/main.js"></script>
   <script>
+    function seqPhotos(prefix, count) {
+      const arr = [];
+      for (let i = 1; i <= count; i++) arr.push(`assets/img/units/${prefix}-${i}.jpg`);
+      return arr;
+    }
+
+    const REAL_LISTINGS = [
+      {
+        id: 'alnata-85',
+        deal: 'sale',
+        dealLabel: '🔥 Căn Thật • Đang Bán',
+        zoneName: 'Diamond Alnata Plus — Celadon City',
+        title: 'Alnata Plus 2PN 85m² — Sở Hữu Ô Đậu Xe Hơi Riêng',
+        priceText: '6,9 tỷ',
+        basePrice: 6.9,
+        pills: ['2PN • 85 m²', 'Sở hữu ô đậu xe hơi riêng', 'Đã bàn giao • Xem nhà ngay'],
+        desc: 'Căn hộ cao cấp 2PN diện tích 85m² tại phân khu Diamond Alnata Plus, đi kèm đặc quyền sở hữu ô đậu xe hơi riêng cực hiếm, hưởng trọn tiện ích tầng 5 & đại lộ Gamuda 61m.',
+        photos: seqPhotos('alnata-85m2', 10)
+      },
+      {
+        id: 'centery-96',
+        deal: 'sale',
+        dealLabel: '🔥 Căn Thật • Đang Bán',
+        zoneName: 'Diamond Centery — Celadon City',
+        title: 'Diamond Centery 2PN 96m² — Sở Hữu Ô Xe Hơi Riêng',
+        priceText: '7,7 tỷ',
+        basePrice: 7.7,
+        pills: ['2PN • 96 m²', 'Sở hữu ô xe hơi riêng', 'Phân khu Resort mới nhất'],
+        desc: 'Căn hộ 2PN rộng 96m² tại phân khu nghỉ dưỡng mới nhất cụm Diamond (bãi biển nhân tạo, hồ bơi resort), đặc biệt có sẵn ô đậu xe hơi định danh riêng cho chủ nhân.',
+        photos: seqPhotos('centery-96m2', 12)
+      },
+      {
+        id: 'emerald-ban-66',
+        deal: 'sale',
+        dealLabel: '🔥 Căn Thật • Đang Bán',
+        zoneName: 'Emerald Precinct — Celadon City',
+        title: 'Emerald 2PN 66m² — Full Nội Thất, Lầu Cao View Thoáng',
+        priceText: '4,3 tỷ',
+        basePrice: 4.3,
+        pills: ['2PN • 66 m²', 'Full nội thất đẹp', 'Lầu cao view thoáng'],
+        desc: 'Căn hộ 2PN diện tích 66m² tại Emerald Precinct, tầng cao view thoáng mát không bị chắn, bàn giao full nội thất sạch đẹp như hình thực tế, dọn vào ở hoặc cho thuê ngay.',
+        photos: seqPhotos('emerald-ban-66m2', 14)
+      },
+      {
+        id: 'emerald-thue-66',
+        deal: 'rent',
+        dealLabel: '🔑 Căn Thật • Cho Thuê',
+        zoneName: 'Emerald Precinct — Celadon City',
+        title: 'Emerald 2PN 66m² — Full Nội Thất, Lầu Cao View Thoáng',
+        priceText: '13,5 triệu/tháng',
+        basePrice: 0,
+        pills: ['2PN • 66 m²', 'Full nội thất xách vali ở ngay', 'Lầu cao view thoáng'],
+        desc: 'Cho thuê căn hộ 2PN 66m² khu Emerald, tầng cao thoáng gió, trang bị đầy đủ nội thất hiện đại theo đúng hình thực tế. Sát công viên 16,4 ha, tiện di chuyển ra AEON Mall.',
+        photos: seqPhotos('emerald-thue-66m2', 13)
+      }
+    ];
+
+    let activeHotDeal = 'all';
+
+    function renderHotListings() {
+      const grid = document.getElementById('hotGrid');
+      const list = REAL_LISTINGS.filter(item => activeHotDeal === 'all' || item.deal === activeHotDeal);
+      grid.innerHTML = list.map(item => {
+        const realIdx = REAL_LISTINGS.indexOf(item);
+        const thumbs = item.photos.slice(1, 5);
+        return `
+          <article class="hot-card">
+            <div class="hot-cover" onclick="openRealLightbox(${realIdx}, 0)" title="Bấm xem trọn bộ ${item.photos.length} ảnh thực tế">
+              <img src="${item.photos[0]}" alt="${item.title}" loading="lazy" />
+              <span class="hot-badge ${item.deal === 'rent' ? 'rent' : ''}">${item.dealLabel}</span>
+              <span class="photo-count">📷 Xem đủ ${item.photos.length} ảnh thật</span>
+            </div>
+            <div class="hot-thumbs">
+              ${thumbs.map((src, i) => `<img src="${src}" alt="Ảnh thực tế ${i+2} - ${item.title}" loading="lazy" onclick="openRealLightbox(${realIdx}, ${i+1})" />`).join('')}
+            </div>
+            <div class="hot-body">
+              <div class="unit-zone">${item.zoneName}</div>
+              <h3 class="unit-title" style="margin-bottom:2px;">${item.title}</h3>
+              <div class="hot-price ${item.deal === 'rent' ? 'rent' : ''}">${item.priceText}</div>
+              <div class="hot-pills">${item.pills.map(p => `<span>${p}</span>`).join('')}</div>
+              <p style="font-size:0.86rem;color:var(--muted);margin-bottom:14px;flex:1;">${item.desc}</p>
+              <div class="unit-actions">
+                ${item.deal === 'sale'
+                  ? `<button class="u-btn u-btn-calc" type="button" onclick="selectForCalc(${item.basePrice}, '${item.title.replace(/'/g, '')}')">🧮 Tính vay (${item.priceText})</button>`
+                  : `<button class="u-btn u-btn-calc" type="button" onclick="openRealLightbox(${realIdx}, 0)">📷 Xem đủ ${item.photos.length} ảnh</button>`}
+                <button class="u-btn u-btn-zalo" type="button" onclick="inquireZalo('${item.title.replace(/'/g, '')}', '${item.priceText}', '${item.deal === 'rent' ? 'Cho thuê' : 'Mua bán'}')">💬 Zalo xem căn này</button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    window.openRealLightbox = function (realIdx, startPhotoIdx) {
+      const item = REAL_LISTINGS[realIdx];
+      lbPhotos = item.photos;
+      lbIdx = startPhotoIdx || 0;
+      document.getElementById('lbTitle').textContent = item.title + ' — ' + item.priceText + ' (' + item.photos.length + ' ảnh thật)';
+      renderLightbox();
+      document.getElementById('lightbox').classList.add('open');
+    };
+
+    document.querySelectorAll('#hotFilters .chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#hotFilters .chip').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        activeHotDeal = btn.dataset.deal;
+        renderHotListings();
+      });
+    });
+
     const UNITS = [
       {
         zone: 'ruby', zoneName: 'Ruby Precinct', type: '2pn',
@@ -776,6 +1010,7 @@
       document.getElementById(id).addEventListener('change', updateCalc);
     });
 
+    renderHotListings();
     renderUnits();
     updateCalc();
   </script>
