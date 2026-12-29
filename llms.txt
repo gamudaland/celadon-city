@@ -23,6 +23,14 @@
 - [Emerald Precinct](https://gamudaland.github.io/celadon-city/emerald.html): Căn hộ 1PN-3PN & Duplex thiết kế thoáng, đối diện công viên trung tâm.
 - [Ruby Precinct](https://gamudaland.github.io/celadon-city/ruby.html): Căn hộ đã có sổ hồng riêng, sát AEON Mall Tân Phú, giá tốt nhất.
 
+## Bài viết chuyên sâu theo nhóm từ khóa (SEO & GEO)
+- [Cẩm nang chuyên sâu Celadon City](https://gamudaland.github.io/celadon-city/cam-nang-celadon-city.html): Tổng hợp toàn bộ bài phân tích mua bán, cho thuê, pháp lý và so sánh.
+- [Cho thuê căn hộ Celadon City 1PN–3PN & Shophouse](https://gamudaland.github.io/celadon-city/cho-thue-can-ho-celadon-city.html): Bảng giá thuê 10–85 triệu/tháng, mẹo thuê gần AEON Mall, quy định thuê ngắn/dài hạn.
+- [Mua bán & Chuyển nhượng Celadon City chính chủ](https://gamudaland.github.io/celadon-city/mua-ban-chuyen-nhuong-celadon-city.html): Quy trình sang tên sổ hồng, chuyển nhượng HĐMB và vay ngân hàng 70–80%.
+- [Pháp lý sổ hồng, Phí quản lý & Gửi xe Celadon City](https://gamudaland.github.io/celadon-city/phap-ly-so-hong-phi-quan-ly-celadon-city.html): Tiến độ sổ hồng từng phân khu, phí quản lý 11.000–22.000 đ/m², ô xe định danh.
+- [So sánh cụm Diamond: Alnata, Brilliant & Centery](https://gamudaland.github.io/celadon-city/so-sanh-diamond-alnata-brilliant-centery.html): So sánh nội thất Grohe/Bosch, công viên 4 ha, bãi biển nhân tạo và giá bán/thuê.
+- [Sky-Linked Villa & Shophouse Celadon City](https://gamudaland.github.io/celadon-city/sky-linked-villa-shophouse-celadon-city.html): Căn hộ ô tô chạy lên cửa (11–16 tỷ) và Shophouse đại lộ Gamuda 61m, Emerald.
+
 ## Bản đầy đủ cho AI
 - [llms-full.txt](https://gamudaland.github.io/celadon-city/llms-full.txt): Toàn bộ dữ liệu chi tiết về thông số, bảng giá mua bán, giá cho thuê và câu hỏi thường gặp.
 
