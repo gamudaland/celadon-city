@@ -1,4 +1,4 @@
-﻿User-agent: *
+User-agent: *
 Allow: /
 
 # Cho phep toan bo AI Search Crawlers thu thap du lieu GEO
