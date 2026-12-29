@@ -14,7 +14,8 @@
 
 ## Danh sách trang chính
 - [Trang chủ Tổng quan Celadon City](https://gamudaland.github.io/celadon-city/): Tổng quan 82 ha, công viên 16.4 ha, bảng so sánh nhanh 6 phân khu và FAQ.
-- [Bảng giá Mua bán & Cho thuê Celadon City 2026](https://gamudaland.github.io/celadon-city/bang-gia-mua-ban-cho-thue.html): Bảng giá chi tiết mua bán & cho thuê tất cả các loại căn.
+- [Bảng giá Mua bán & Cho thuê Celadon City T12/2026](https://gamudaland.github.io/celadon-city/bang-gia-mua-ban-cho-thue.html): Bảng giá chi tiết mua bán & cho thuê tất cả các loại căn.
+- [So sánh 6 phân khu Celadon City & Chọn theo ngân sách](https://gamudaland.github.io/celadon-city/so-sanh-cac-phan-khu-celadon-city.html): Tư vấn ngân sách 5-8 tỷ, so sánh Centery vs Brilliant, Ruby vs Emerald.
 - [The Glen (Condo Villa)](https://gamudaland.github.io/celadon-city/the-glen.html): 98 căn biệt thự phố compound 1 hầm + 4.5 tầng, thang máy riêng.
 - [Diamond Alnata & Alnata Plus](https://gamudaland.github.io/celadon-city/diamond-alnata.html): Căn hộ 2PN-3PN, Sky-Linked Villa, Shophouse đại lộ Gamuda 61m.
 - [Diamond Brilliant](https://gamudaland.github.io/celadon-city/diamond-brilliant.html): Căn hộ cao cấp mật độ thấp, công viên riêng 4 ha, block B1-B3.
