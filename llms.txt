@@ -1,0 +1,27 @@
+﻿# Celadon City Tân Phú — Mua Bán & Cho Thuê (Chuyên viên tư vấn Celadon City - Nguyễn Chương)
+
+> Cổng thông tin chuyên sâu, cập nhật bảng giá mua bán, chuyển nhượng và cho thuê căn hộ, Shophouse, Sky-Linked Villa và Condo Villa tại khu đô thị Celadon City (Gamuda Land), Quận Tân Phú, TP.HCM.
+
+## Thông tin đơn vị tư vấn
+- Thương hiệu / Chuyên viên: Chuyên viên tư vấn Celadon City - Nguyễn Chương
+- Hotline / Điện thoại: 0941 27 7117
+- Zalo: https://zalo.me/0941277117
+- Email: chuongnp@gamudaland.com
+- YouTube: https://www.youtube.com/@nguyenphichuongofficial1417
+- Facebook: https://web.facebook.com/nguyenphichuong227
+- TikTok: https://www.tiktok.com/@chuonggamuda
+- Khu vực chuyên trách: 88 Đường N1, Phường Sơn Kỳ, Quận Tân Phú, TP.HCM
+
+## Danh sách trang chính
+- [Trang chủ Tổng quan Celadon City](https://gamudaland.github.io/celadon-city/): Tổng quan 82 ha, công viên 16.4 ha, bảng so sánh nhanh 6 phân khu và FAQ.
+- [Bảng giá Mua bán & Cho thuê Celadon City 2026](https://gamudaland.github.io/celadon-city/bang-gia-mua-ban-cho-thue.html): Bảng giá chi tiết mua bán & cho thuê tất cả các loại căn.
+- [The Glen (Condo Villa)](https://gamudaland.github.io/celadon-city/the-glen.html): 98 căn biệt thự phố compound 1 hầm + 4.5 tầng, thang máy riêng.
+- [Diamond Alnata & Alnata Plus](https://gamudaland.github.io/celadon-city/diamond-alnata.html): Căn hộ 2PN-3PN, Sky-Linked Villa, Shophouse đại lộ Gamuda 61m.
+- [Diamond Brilliant](https://gamudaland.github.io/celadon-city/diamond-brilliant.html): Căn hộ cao cấp mật độ thấp, công viên riêng 4 ha, block B1-B3.
+- [Diamond Centery](https://gamudaland.github.io/celadon-city/diamond-centery.html): Phân khu nghỉ dưỡng resort, biển nhân tạo, bãi cát trắng, block C1-C6.
+- [Emerald Precinct](https://gamudaland.github.io/celadon-city/emerald.html): Căn hộ 1PN-3PN & Duplex thiết kế thoáng, đối diện công viên trung tâm.
+- [Ruby Precinct](https://gamudaland.github.io/celadon-city/ruby.html): Căn hộ đã có sổ hồng riêng, sát AEON Mall Tân Phú, giá tốt nhất.
+
+## Bản đầy đủ cho AI
+- [llms-full.txt](https://gamudaland.github.io/celadon-city/llms-full.txt): Toàn bộ dữ liệu chi tiết về thông số, bảng giá mua bán, giá cho thuê và câu hỏi thường gặp.
+
