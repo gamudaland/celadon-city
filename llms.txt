@@ -14,6 +14,7 @@
 
 ## Danh sách trang chính
 - [Trang chủ Tổng quan Celadon City](https://gamudaland.github.io/celadon-city/): Tổng quan 82 ha, công viên 16.4 ha, bảng so sánh nhanh 6 phân khu và FAQ.
+- [Báo giá & Hình ảnh thực tế Celadon City (Đã bàn giao)](https://gamudaland.github.io/celadon-city/bao-gia.html): Bộ lọc trực tuyến theo phân khu & loại căn, phóng to ảnh thật và tính vay ngân hàng tự động.
 - [Bảng giá Mua bán & Cho thuê Celadon City T12/2026](https://gamudaland.github.io/celadon-city/bang-gia-mua-ban-cho-thue.html): Bảng giá chi tiết mua bán & cho thuê tất cả các loại căn.
 - [So sánh 6 phân khu Celadon City & Chọn theo ngân sách](https://gamudaland.github.io/celadon-city/so-sanh-cac-phan-khu-celadon-city.html): Tư vấn ngân sách 5-8 tỷ, so sánh Centery vs Brilliant, Ruby vs Emerald.
 - [The Glen (Condo Villa)](https://gamudaland.github.io/celadon-city/the-glen.html): 98 căn biệt thự phố compound 1 hầm + 4.5 tầng, thang máy riêng.
