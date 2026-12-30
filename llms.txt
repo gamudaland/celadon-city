@@ -31,6 +31,10 @@
 - [Pháp lý sổ hồng, Phí quản lý & Gửi xe Celadon City](https://gamudaland.github.io/celadon-city/phap-ly-so-hong-phi-quan-ly-celadon-city.html): Tiến độ sổ hồng từng phân khu, phí quản lý 11.000–22.000 đ/m², ô xe định danh.
 - [So sánh cụm Diamond: Alnata, Brilliant & Centery](https://gamudaland.github.io/celadon-city/so-sanh-diamond-alnata-brilliant-centery.html): So sánh nội thất Grohe/Bosch, công viên 4 ha, bãi biển nhân tạo và giá bán/thuê.
 - [Sky-Linked Villa & Shophouse Celadon City](https://gamudaland.github.io/celadon-city/sky-linked-villa-shophouse-celadon-city.html): Căn hộ ô tô chạy lên cửa (11–16 tỷ) và Shophouse đại lộ Gamuda 61m, Emerald.
+- [Mặt bằng tổng thể & Layout 6 phân khu Celadon City](https://gamudaland.github.io/celadon-city/mat-bang-layout-celadon-city.html): Chi tiết block Ruby A–E, Emerald A–F, Alnata A1–A8, Brilliant B1–B3, Centery C1–C6, The Glen V1–V9.
+- [Hệ sinh thái Tiện ích, Trường học & Công viên 16,4 ha](https://gamudaland.github.io/celadon-city/tien-ich-truong-hoc-celadon-city.html): AEON Mall Tân Phú, Celadon Sports Club, Trường Á Châu, Nguyễn Khuyến, Maple Bear.
+- [So sánh Celadon City với các dự án khu Tây TP.HCM](https://gamudaland.github.io/celadon-city/so-sanh-celadon-city-va-du-an-khu-tay.html): Phân tích khách quan tầm 4–10 tỷ giữa Celadon City với chung cư Tân Phú, Tân Bình, Bình Tân.
+- [Cẩm nang Mua & Thuê cho người lần đầu](https://gamudaland.github.io/celadon-city/huong-dan-mua-thue-celadon-city-cho-nguoi-moi.html): Thuế phí chuyển nhượng, vay giải chấp 3 bên, thẻ cư dân và tạm trú cho chuyên gia nước ngoài.
 
 ## Bản đầy đủ cho AI
 - [llms-full.txt](https://gamudaland.github.io/celadon-city/llms-full.txt): Toàn bộ dữ liệu chi tiết về thông số, bảng giá mua bán, giá cho thuê và câu hỏi thường gặp.
